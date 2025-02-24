@@ -33,6 +33,7 @@ Bussi kulkee aamuviidestä puoleenyöhön asti. **Muista leimata lippu joko enne
 - Prahan vanha juutalainen hautausmaa
 - Kaarlensilta
 - John Lennon -seinä
+
 **Iltapäivä**
 - Illalla jääkiekko otteluun ?
 
