@@ -56,11 +56,13 @@ Hallille pääsee myös raitiovaunulla nro 8. (matka-aika 30min)
 **Aamupäivä**
 - Prahan linna
 - Pyhän Vituksen katedraali
+
 **Iltapäivä**
 - Shoppailu: Palladium <= majapaikan lähellä
 - Shoppailu: Máj - House of Fun
 - Franz Kafkan patsas
 - Dancing House
+
 **Ilta**
 - olutkuppilaan: U Pinkasů / U Fleků
 
