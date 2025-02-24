@@ -3,9 +3,6 @@ Welcome to the web wiki!
 # Terve
 
 
-
-https://www.google.com/maps/d/viewer?mid=1ATVuf_EX7Kjj1VtkASHi0-B1FrBRpGc&hl=en&femb=1&ll=50.08255452308004%2C14.423224986399793&z=15
-
 https://kohteenamaailma.fi/eurooppa/prahan-linna-st-vituksen-katedraali-ja-kultainen-kuja/
 
 
@@ -46,13 +43,6 @@ Hallille pääsee myös raitiovaunulla nro 8. (matka-aika 30min)
 *- Yhteensä 10 pelaajalla NHL kokemusta*
 *- Suomalaisia 5 pelaajaa*
  **- Liput noin 15 eur/kpl**
-
-
-
-![[Pasted image 20250218155549.png]]
-![[Pasted image 20250218155609.png]]
-
-![[Pasted image 20250219143206.png]]
 
 
 ## Keskiviikko 5.3.
