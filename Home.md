@@ -39,11 +39,14 @@ Bussi kulkee aamuviidestä puoleenyöhön asti. **Muista leimata lippu joko enne
 
 **Metrolinja B keltainen pysäkki Českomoravská (lähin hallia) ei ole toiminnassa** 
 B-linjan seuraava pysäkki on **Vysočanská**, sieltä on 700m hallille
+
 Hallille pääsee myös raitiovaunulla nro 8. (matka-aika 30min)
 
 *- Yhteensä 10 pelaajalla NHL kokemusta*
+
 *- Suomalaisia 5 pelaajaa*
- **- Liput noin 15 eur/kpl**
+
+**- Liput noin 15 eur/kpl**
 
 
 ## Keskiviikko 5.3.
